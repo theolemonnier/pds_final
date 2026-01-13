@@ -1,0 +1,36 @@
+# data 
+/data/detections
+/data/gt_for_AFLink
+/data/mot_format
+/data/occluded_traj
+/data/trajectories
+/data/raw/test/frames/
+/data/raw/train/frames/
+
+
+# pycache 
+__pycache__/
+
+# notebooks results
+/notebooks/results
+/notebooks/prototype.ipynb
+
+# Packaging metadata
+*.egg-info/
+*.egg
+
+/unzip.py 
+
+# model 
+# /models/
+
+# notebook non finaux 
+/notebooks/
+
+# videos 
+/notebooks_finaux/results/perturbations/
+/notebooks_finaux/results/traj/
+/notebooks_finaux/results/annotations_only/
+/notebooks_finaux/figures/
+
+

@@ -1,0 +1,74 @@
+{
+  "n_occlusion [frames]": 3,
+  "t_occlusions [s]": 0.5,
+  "global": {
+    "precision": 0.8602993585174625,
+    "recall": 0.7297460701330108
+  },
+  "per_class": {
+    "0": {
+      "name": "bus",
+      "precision": 0.9767441860465116,
+      "recall": 0.7,
+      "TP": 42,
+      "FP": 1,
+      "FN": 18
+    },
+    "1": {
+      "name": "car",
+      "precision": 0.9811320754716981,
+      "recall": 0.7172413793103448,
+      "TP": 104,
+      "FP": 2,
+      "FN": 41
+    },
+    "2": {
+      "name": "bike",
+      "precision": 0.9047619047619048,
+      "recall": 0.76,
+      "TP": 19,
+      "FP": 2,
+      "FN": 6
+    },
+    "3": {
+      "name": "ped",
+      "precision": 0.9342105263157895,
+      "recall": 0.8255813953488372,
+      "TP": 71,
+      "FP": 5,
+      "FN": 15
+    },
+    "4": {
+      "name": "motorbike",
+      "precision": 0.8795411089866156,
+      "recall": 0.7255520504731862,
+      "TP": 920,
+      "FP": 126,
+      "FN": 348
+    },
+    "5": {
+      "name": "truck",
+      "precision": 0.95,
+      "recall": 0.6129032258064516,
+      "TP": 19,
+      "FP": 1,
+      "FN": 12
+    },
+    "6": {
+      "name": "tricyle",
+      "precision": 1.0,
+      "recall": 0.8181818181818182,
+      "TP": 9,
+      "FP": 0,
+      "FN": 2
+    },
+    "7": {
+      "name": "van",
+      "precision": 1.0,
+      "recall": 0.8214285714285714,
+      "TP": 23,
+      "FP": 0,
+      "FN": 5
+    }
+  }
+}
