@@ -11,11 +11,13 @@ The complete project report is available as a **PDF** in this repository.
 
 ## Repository Setup
 
-All experiments should be run from the `bacasable/` directory.
+All experiments should be run from the `pds_final/` directory.
+
+cd pds_final # if not already in it 
 
 ```bash
-cd bacasable
-pip install -r requirements.txt
+conda env create -f environment.yml
+conda activate pds
 pip install -e project
 ```
 ## important note
